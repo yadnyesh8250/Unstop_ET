@@ -1,0 +1,15 @@
+# STANDARD OPERATING PROCEDURE: HIGH-TEMPERATURE WORK & LOTO
+Document ID: SOP-P3-LOTO-005
+Scope: Plant 3 Maintenance Operations
+Compliance Standard: OSHA 1910.147 (Lock-Out-Tag-Out)
+
+## 1. Safety Requirements
+Before initiating any disassembly on mechanical seals or bearings for pumps carrying hot fluids (exceeding 60°C):
+1.  **Isolation:** Turn off power at the main breaker and apply padlocks (LOTO).
+2.  **Depressurization:** Release system pressure slowly. Verify line pressure reads 0.0 bar before loosening casing bolts.
+3.  **PPE:** Required: Heat-resistant gloves, face shield, and chemical-resistant apron.
+
+## 2. Gasket Installation Audits
+For any assembly replacement:
+*   Technicians must verify the gasket matches the temperature rating specified in the technical manual.
+*   Installing a standard G-90 gasket in high-temperature (> 80°C) areas constitutes a Level 1 safety violation.

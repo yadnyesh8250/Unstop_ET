@@ -1,0 +1,17 @@
+# HISTORICAL MAINTENANCE LOGS: PUMP P101
+Asset ID: AST-P101-P3
+Location: Plant 3, Sector B
+
+---
+
+## Log Date: 2025-01-20
+*   **Technician:** Bob Carter (Senior Maintenance Engineer)
+*   **Action:** Replaced leaking mechanical seal assembly.
+*   **Notes:** Installed standard gasket G-90. Torque casing bolts to 45 Nm. Pressure tested and returned to active service. Operating temperature recorded: 75°C.
+
+---
+
+## Log Date: 2025-10-12
+*   **Technician:** Alice Vance (Operations Technician)
+*   **Action:** Lubricated bearings and inspected vibration isolators.
+*   **Notes:** Vibration levels nominal. Bearing housing temperature: 62°C.

@@ -1,0 +1,11 @@
+# INSPECTION REPORT: PLANT 3 (Q1 AUDIT)
+Document ID: AUD-PL3-2026-Q1
+Auditor: Sarah Jenkins (Compliance Division)
+Date: 2026-02-15
+
+## Observations - Asset P101
+*   **Asset Name:** Water Feed Pump P101
+*   **Status:** Operational.
+*   **Visual Checks:** Minor wear noted on the bearing housing. No active leakage detected at the seal gland.
+*   **Operating Temperature:** Bearings running at 68°C (within manual limit of 85°C).
+*   **Safety Warning:** High-temperature gaskets were specified in the Q1 review, but the standard gasket (G-90) was observed on the spare parts shelf designated for P101. This must be corrected.

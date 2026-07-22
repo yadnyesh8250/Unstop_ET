@@ -1,0 +1,17 @@
+# TECHNICAL MANUAL: WATER FEED PUMP P101
+Document ID: MAN-P101-REV3
+Section: 4.0 Seal Assembly & Mechanical Specs
+
+## 4.1 Description
+The Water Feed Pump Model P101 is a centrifugal pump designed for high-pressure water supply operations in Plant 3. It utilizes a mechanical cartridge seal assembly to prevent high-temperature water leaks.
+
+## 4.2 Seal Torque Settings
+When assembling the casing bolts and securing the cartridge seal gland plate:
+*   Standard Operating Temperature (< 80°C): Torque bolts to 45 Nm.
+*   High-Temperature Operations (80°C - 150°C): Torque bolts to 60 Nm.
+*   Use Gasket model G-90-TEMP for high-temperature operations. Standard G-90 gaskets are rated up to 80°C only.
+
+## 4.3 Limits
+*   Max pressure: 15 bar.
+*   Operating range: 3.5 - 12.0 bar.
+*   Bearing temperature limit: 85°C.

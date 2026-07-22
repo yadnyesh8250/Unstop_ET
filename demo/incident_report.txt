@@ -1,0 +1,13 @@
+# INCIDENT REPORT: AST-P101-P3 SYSTEM FAILURE
+Date of Incident: 2026-07-22 (Current Shift)
+Reported By: Alice Vance (Operations Technician)
+Incident Level: Critical
+
+---
+
+## Description of Failure
+At 20:45:00 local time, Water Feed Pump P101 in Plant 3 experienced a sudden pressure drop to 2.8 bar (under standard operational limits of 3.5 bar). A loud grinding noise was reported from the shaft assembly, and operational telemetry showed bearing housing temperatures spiking to 92°C.
+
+A visual inspection confirmed a severe seal leak, with steam and water venting from the casing interface. 
+
+The pump was shut down manually. A safety tag was hung. Maintenance is scheduled for the next shift.
